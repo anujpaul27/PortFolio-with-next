@@ -82,7 +82,7 @@ const Hero = () => {
           <div className="relative">
             <div className="w-80 h-80 md:w-96 md:h-96 rounded-3xl overflow-hidden border-4 border-slate-700 shadow-2xl">
               <Image
-                src="/profile-photo.jpg"
+                src="/projects/profile-photo.jpg"
                 alt="Anus Paul"
                 width={400}
                 height={400}

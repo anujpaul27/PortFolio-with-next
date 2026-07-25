@@ -36,7 +36,7 @@ const EducationExperience = () => {
 
   return (
     <section id="experience" className="py-24 bg-slate-900">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
