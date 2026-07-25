@@ -1,11 +1,11 @@
-import Link from "next/link";
-import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import About from "./components/Skills";
 
 export default function Home() {
   return (
     <>
       <Hero />
+      <About/>
     </>
   );
 }
