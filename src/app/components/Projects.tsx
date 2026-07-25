@@ -16,7 +16,7 @@ const Projects = () => {
       tech: ['React.js', 'Node.js', 'MongoDB', 'Firebase Auth', 'Framer Motion', 'Tailwind'],
       live: 'https://linkup-f4145.web.app/',
       github: 'https://github.com/anujpaul27/LinkUp-Social-Media',
-      featured: true,
+      featured: false,
     },
     {
       id: 'thinkshare',
@@ -27,17 +27,17 @@ const Projects = () => {
       tech: ['Next.js 16', 'Express.js', 'MongoDB', 'BetterAuth', 'SWR', 'Framer Motion'],
       live: 'https://think-share-amber.vercel.app/',
       github: 'https://github.com/anujpaul27/ThinkShare-Client_Site',
-      featured: true,
+      featured: false,
     },
     {
-      id: 'portfolio',
-      title: 'Personal Portfolio Website',
+      id: 'book-chimp',
+      title: 'Modern full-stack book management platform',
       description:
-        'A modern, fully responsive portfolio built with Next.js, Tailwind CSS, DaisyUI, and Framer Motion to showcase projects and skills.',
-      image: '/projects/portfolio.jpg',
+        'BookChimp is a modern full-stack book management platform that enables users to discover, browse, and manage books through an intuitive and responsive interface. The application focuses on providing a seamless reading and book exploration experience with secure authentication and efficient data management.',
+      image: '/projects/book-chimp.jpg',
       tech: ['Next.js', 'Tailwind CSS', 'Framer Motion', 'react-icons'],
-      live: '#', // Current site
-      github: 'https://github.com/anujpaul27',
+      live: 'https://bookchimp-frontend.onrender.com/', // Current site
+      github: 'https://github.com/anujpaul27/BookChimp-Frontend',
       featured: false,
     },
   ];

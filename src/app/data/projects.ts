@@ -72,20 +72,21 @@ export const projects = [
     ],
   },
   {
-    id: 'portfolio',
-    title: 'Personal Portfolio Website',
+    id: 'book-chimp',
+    title: 'Modern full-stack book management platform',
     shortDescription:
-      'A modern, fully responsive portfolio built with Next.js, Tailwind CSS, and Framer Motion.',
-    fullDescription: `This portfolio website was created to showcase my skills, projects, and experience as a Full-Stack Developer. 
-    It features smooth animations, a clean dark theme, and fully responsive design across all devices.`,
-    image: '/projects/portfolio.jpg',
-    tech: ['Next.js', 'Tailwind CSS', 'Framer Motion', 'react-icons', 'TypeScript'],
-    live: '#',
-    github: 'https://github.com/anujpaul27',
+      'A modern, fully responsive BookChimp built with Next.js, Tailwind CSS, and Framer Motion.',
+    fullDescription: `BookChimp is a modern full-stack book management platform that enables users to discover, browse, and manage books through an intuitive and responsive interface. The application focuses on providing a seamless reading and book exploration experience with secure authentication and efficient data management.`,
+    image: '/projects/book-chimp.jpg',
+    tech: ['Next.js', 'Tailwind CSS', 'Framer Motion', 'react-icons', 'TypeScript','Node.js','Express.js', 'MongoDB','Mongoose'],
+    live: 'https://bookchimp-frontend.onrender.com/',
+    github: 'https://github.com/anujpaul27/BookChimp-Frontend',
     challenges: [
-      'Creating smooth scroll animations and staggered reveals',
-      'Maintaining consistent design language across all sections',
-      'Optimizing performance and image loading',
+      'Designing a scalable folder structure',
+      'Managing application state efficiently',
+      'Creating responsive layouts for all screen sizes',
+      'Handling API loading and error states',
+      'Authentication flow implementation'
     ],
     futurePlans: [
       'Add blog section',
