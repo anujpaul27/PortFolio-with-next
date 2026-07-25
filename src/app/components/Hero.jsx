@@ -45,8 +45,8 @@ const Hero = () => {
               View My Work
             </a>
             <a
-              href="/Anuj-Resume.pdf"
-              className="btn btn-outline px-8 py-3 text-lg font-medium flex items-center gap-2 border-slate-600"
+              href="https://drive.google.com/file/d/1ZRA0fgnmLytMHwq5VrRAxW-nBfq1mUgR/view?usp=sharing"
+              className="btn  px-8 py-3 text-lg font-medium flex items-center gap-2 border-slate-600"
               download
             >
               <FaDownload /> Download Resume

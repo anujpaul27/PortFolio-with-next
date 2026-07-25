@@ -10,7 +10,6 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
-    { href: "#hero", label: "About" },
     { href: "#skills", label: "Skills" },
     { href: "#experience", label: "Experience" },
     { href: "#projects", label: "Projects" },
@@ -116,7 +115,7 @@ const Navbar = () => {
             </a>
 
             <a
-              href="/Anuj-Resume.pdf"
+              href="https://drive.google.com/file/d/1ZRA0fgnmLytMHwq5VrRAxW-nBfq1mUgR/view?usp=sharing"
               download
               className="ml-2 px-5 py-2 bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium rounded-lg transition-colors"
             >

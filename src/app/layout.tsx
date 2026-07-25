@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AuthApp - Secure Access",
+  title: "Resume Anus paul ",
   description: "Next.js application styled with DaisyUI",
 };
 
