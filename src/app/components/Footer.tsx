@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
-import { motion } from 'framer-motion';
-import { FaGithub, FaLinkedin, FaTwitter, FaHeart } from 'react-icons/fa';
-import Link from 'next/link';
+import { motion } from "framer-motion";
+import { FaGithub, FaLinkedin, FaTwitter, FaHeart } from "react-icons/fa";
+import Link from "next/link";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -10,27 +10,27 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: <FaGithub size={20} />,
-      href: 'https://github.com/anujpaul27',
-      label: 'GitHub',
+      href: "https://github.com/anujpaul27",
+      label: "GitHub",
     },
     {
       icon: <FaLinkedin size={20} />,
-      href: 'https://linkedin.com/in/anujpaul28',
-      label: 'LinkedIn',
+      href: "https://linkedin.com/in/anujpaul28",
+      label: "LinkedIn",
     },
     {
       icon: <FaTwitter size={20} />,
-      href: 'https://twitter.com/anujpaul_dev',
-      label: 'Twitter',
+      href: "https://twitter.com/anujpaul_dev",
+      label: "Twitter",
     },
   ];
 
   const quickLinks = [
-    { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Contact', href: '#contact' },
+    { name: "About", href: "#about" },
+    { name: "Skills", href: "#skills" },
+    { name: "Experience", href: "#experience" },
+    { name: "Projects", href: "#projects" },
+    { name: "Contact", href: "#contact" },
   ];
 
   return (
@@ -49,7 +49,7 @@ const Footer = () => {
                 AP
               </div>
               <div>
-                <h3 className="text-white font-semibold text-lg">Anus Paul</h3>
+                <h3 className="text-white font-semibold text-lg">Anuj Paul</h3>
                 <p className="text-slate-400 text-sm">Full-Stack Developer</p>
               </div>
             </div>
@@ -117,10 +117,11 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-slate-500 text-sm text-center sm:text-left">
-            © {currentYear} Anus Paul. All rights reserved.
+            © {currentYear} Anuj Paul. All rights reserved.
           </p>
           <p className="text-slate-500 text-sm flex items-center gap-1.5">
-            Made with <FaHeart className="text-red-500 text-xs" /> using Next.js & Tailwind
+            Made with <FaHeart className="text-red-500 text-xs" /> using Next.js
+            & Tailwind
           </p>
         </div>
       </div>

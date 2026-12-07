@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Resume Anus paul ",
+  title: "Resume Anuj paul ",
   description: "Next.js application styled with DaisyUI",
 };
 

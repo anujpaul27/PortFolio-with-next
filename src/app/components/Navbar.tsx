@@ -60,7 +60,7 @@ const Navbar = () => {
               </div>
               <div>
                 <div className="font-semibold text-xl tracking-tight text-white">
-                  Anus Paul
+                  Anuj Paul
                 </div>
                 <div className="text-xs text-slate-400 -mt-1">
                   Full-Stack Developer
