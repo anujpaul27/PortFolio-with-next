@@ -13,6 +13,7 @@ export default function Home() {
       <EducationExperience/>
       <Projects/>
       <Contact/>
+      {/* Adding footer with dynamic */}
       <Footer/>
     </div>
   );
